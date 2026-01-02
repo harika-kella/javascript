@@ -1,0 +1,18 @@
+git config --global user.name "harika-kella"
+git config --global user.email "hh0104100@gmail.com"
+
+
+
+
+git init
+git add .
+git commit -m "02-01-2026"
+git branch -M main
+git remote add origin https://github.com/harika-kella/javascript.git
+git push -u origin main
+
+
+
+git remote add origin https://github.com/harika-kella/javascript.git
+git branch -M main
+git push -u origin main
